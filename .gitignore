@@ -1,0 +1,12 @@
+# Build artifacts
+dcd/dcd
+dcd/build/
+*.o
+*.a
+*.out
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
